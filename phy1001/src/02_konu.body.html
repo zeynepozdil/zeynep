@@ -1,0 +1,322 @@
+<section class="cover">
+  <div>
+    <p class="kicker">PHY1001 · Konu anlatımı · Bölüm 4–7</p>
+    <h1>Kuvvetten<br>potansiyel enerjiye</h1>
+    <div class="rule"></div>
+    <p class="sub">Young ve Freedman slaytlarının bütünü: tanım, işaret, türetme ve her formülün yanında duran gerekçe.</p>
+    <p class="meta">Anlatım Türkçedir. Terimler slayttaki İngilizce adlarıyla da anılır; sınav sorusu İngilizce gelirse eşleştirme hazır olsun. Sayısal örneklerin tam kâğıdı ayrı PDF’dedir.</p>
+  </div>
+  <p class="small">Okuma sırası haritadaki on iki oturumdur. Bu dosyada bölüm numaraları slayt bölümleriyle aynıdır.</p>
+</section>
+
+<h2>Bölüm 4 · Newton yasaları</h2>
+<h3>4.1 Hareketin nedeni</h3>
+<p>Kinematik, hareketi betimler: konum, hız, ivme. Dinamik, o hareketi kuvvetin nasıl doğurduğunu söyler. Newton bu yasaları bir teorem gibi türetmemiştir; deneylerden okumuştur. Dersin geri kalanı, üç yasanın aynı cümleyi farklı düzeneklerde tekrar etmesidir.</p>
+<p>Kuvvet, bir cismin başka bir cisim üzerine etkisidir. Tek başına “kuvvet vardır” denmez; kimin kime uyguladığı yazılır. Kuvvet vektördür. Büyüklüğü newton cinsindendir, yönü vardır, toplanırken bileşenlerine ayrılır.</p>
+<p>Slaytın dört günlük kuvveti şunlardır.</p>
+<table>
+  <tr><th>Kuvvet</th><th>Tür</th><th>Yön</th><th>Ne zaman diyagrama girer</th></tr>
+  <tr><td>Ağırlık \(\vec w\)</td><td>uzun menzil, kütleçekim</td><td>Dünya’nın merkezine, yani burada aşağı</td><td>Kütlesi olan her cisimde. Uzayda da vardır; “hissedilmemesi” başka şeydir.</td></tr>
+  <tr><td>Normal \(\vec n\)</td><td>temas</td><td>yüzeye dik, yüzeyden cisme doğru</td><td>Cisim bir yüzeye basıyorsa veya dayanıyorsa.</td></tr>
+  <tr><td>Sürtünme \(\vec f\)</td><td>temas</td><td>yüzeye paralel, kaymaya veya kayma eğilimine ters</td><td>Yüzey pürüzlüyse. Sürtünmesiz denmişse çizilmez.</td></tr>
+  <tr><td>Gerilme \(\vec T\)</td><td>temas, ip veya zincir</td><td>ip boyunca, ipin çektiği yöne</td><td>İp gerginse. İdeal ip itmez, yalnız çeker.</td></tr>
+</table>
+<p>Bunların hepsi, derinlikte dört temel etkileşime iner: kütleçekim, elektromanyetik, yeğin çekirdek, zayıf çekirdek. Normal, sürtünme ve gerilme, moleküller arasındaki elektromanyetik kuvvettir. Ders ölçeğinde onları ayrı kuvvetler gibi kullanırız; “temas kuvvetinin aslı elektromanyetiktir” cümlesi, bölüm 5’in kapanışıdır.</p>
+<p>Büyüklük hissi, slayttaki cetvelden: orta boy elma yaklaşık \(1\,\mathrm{N}\), 110 kg’lık bir oyuncu yaklaşık \(1{,}1\times 10^3\,\mathrm{N}\), mavi balina yaklaşık \(1{,}9\times 10^6\,\mathrm{N}\). Hidrojen atomunda proton–elektron elektrik çekimi \(8{,}2\times 10^{-8}\,\mathrm{N}\), aynı çiftin kütleçekimi \(3{,}6\times 10^{-47}\,\mathrm{N}\). Günlük hayattaki “kuvvet” ile atom ölçeği arasında bu uçurum vardır; ikisi de aynı newton birimindedir.</p>
+
+<h3>4.2 Bileşen ve net kuvvet</h3>
+<p>Bir kuvveti ölçmek için yaylı terazi yeter; ok, kuvvetin büyüklüğünü, yayın uzadığı yön de doğrultusunu verir. Şekle çizerken okun uzunluğu büyüklükle orantılı tutulur.</p>
+<p>Birden fazla kuvvet aynı noktaya biniyorsa, etki, kuvvetlerin vektör toplamının etkisine eşittir. Buna süperpozisyon denir. Toplamın adı bileşke ya da net kuvvettir:</p>
+<div class="eq">\[ \vec R = \sum\vec F. \]</div>
+<p>Toplama, eksen seçerek yapılır. \(+x\) ve \(+y\) birbirine dik seçilir. \(\theta\) açısı \(+x\)’ten ölçülüyorsa</p>
+<div class="eq">\[ F_x = F\cos\theta, \qquad F_y = F\sin\theta. \]</div>
+<p>Açı \(+x\)’ten ölçülmüyorsa önce “bu okun \(+x\)’e göre açısı nedir” diye çevir. Slayt 4.1’deki gibi bir ok, eksi \(x\) ekseninin \(53^\circ\) üstündeyse, \(+x\)’ten açısı \(180^\circ-53^\circ=127^\circ\)’dir. O zaman \(F_x\) negatif, \(F_y\) pozitif çıkar. İşareti kosinüse ezberletme; oku hangi yarıma düştüğüne bak.</p>
+<p>Net kuvvetin bileşenleri, bileşenlerin toplamıdır:</p>
+<div class="eq">\[ R_x = \sum F_x, \qquad R_y = \sum F_y, \qquad R=\sqrt{R_x^2+R_y^2}. \]</div>
+<p>Yön için her iki işarete bakılır. \(R_x&lt;0\), \(R_y&gt;0\) ise net kuvvet ikinci çeyrektedir. Açı, \(\operatorname{atan2}(R_y,R_x)\) ile bulunur. Tek başına \(\arctan(|R_y/R_x|)\) yalnız dar açıyı verir; onu çeyreğe sen yerleştirirsin.</p>
+<div class="box">
+  <div class="label">Kısa sayı</div>
+  <p>\(100\,\mathrm{N}\), \(+x\) ile \(30^\circ\): \(F_x=86{,}6\,\mathrm{N}\), \(F_y=50{,}0\,\mathrm{N}\). Aynı \(100\,\mathrm{N}\) eksi \(x\)’in \(30^\circ\) üstündeyse \(F_x=-86{,}6\,\mathrm{N}\), \(F_y=+50{,}0\,\mathrm{N}\). Büyüklükler aynı, net kuvvete katkıları değildir.</p>
+</div>
+
+<h3>4.3 Birinci yasa ve eylemsiz çerçeve</h3>
+<p>Cisim duruyorsa ya da sabit hızla doğru boyunca gidiyorsa dengededir. Bunun koşulu net kuvvetin sıfır olmasıdır:</p>
+<div class="eq">\[ \sum\vec F = \vec 0. \]</div>
+<p>Hokey diski, sürtünmesiz buzda itildikten sonra sabit hızla gider; çünkü yatay net kuvvet kalmamıştır. Çocuklu kızak sabit hızla kayıyorsa dört kuvvet birbirini götürür: ağırlık aşağı, normal yukarı, ayağın itişi öne, sürtünme geri. Net sıfır olduğu için hız değişmez. “Hareket etmek için net kuvvet gerekir” cümlesi Aristoteles’ten kalmadır ve yanlıştır. Net kuvvet, hızı değil ivmeyi doğurur.</p>
+<p>Yasa her çerçevede doğru görünmez. Düz yolda hızlanan bir otobüstesin ve patenlesin. Otobüse göre geri kayarsın. Otobüste sana bakan kişi “net kuvvet yok ama hızın değişti” der. Otobüs yere göre ivmelenmektedir; eylemsiz çerçeve değildir. Newton’un birinci yasasının geçerli olduğu çerçeveye eylemsiz referans çerçevesi denir. Yere çakılı laboratuvar, bu dersin çerçevesidir.</p>
+<p>Çarpışma mankeni de aynı yasadır. Araba duvara çarpar, durur. Mankeni bağlayan kemer yoksa manken, arabanın eski hızıyla ileri gitmeye devam eder. Arabaya göre “öne fırlatan bir kuvvet” varmış gibi görünür. Yere göre böyle bir kuvvet yoktur. Manken, birinci yasa gereği hızını korur; araba hızını kaybeder.</p>
+<p>Düzgün çember hareketinde hızın yönü sürekli değiştiği için ivme vardır. İvme merkeze bakar. Öyleyse net kuvvet de merkeze bakmak zorundadır. Bu, birinci yasanın çembere uygulanmış hâlidir: net kuvvet sıfır olsaydı cisim teğet boyunca dümdüz giderdi.</p>
+
+<h3>4.4 İkinci yasa</h3>
+<p>Deney şunu söyler: aynı cisme uygulanan net kuvvet büyüdükçe ivme aynı oranda büyür; net kuvvet sabitken kütle büyüdükçe ivme aynı oranda küçülür. İkisi bir arada:</p>
+<div class="eq">\[ \sum\vec F = m\vec a. \]</div>
+<p>Bu, kuvvetin tanım bağıntısı olarak da okunabilir. Bir newton, \(1\,\mathrm{kg}\) kütleye \(1\,\mathrm{m/s^2}\) ivme veren net kuvvettir:</p>
+<div class="eq">\[ 1\,\mathrm{N} = 1\,\mathrm{kg\cdot m/s^2}. \]</div>
+<p>Bileşen biçimi, problem çözerken yazılan asıl satırdır. Eksenler dik seçildiyse \(x\) denklemi \(y\)’yi taşımaz:</p>
+<div class="eq">\[ \sum F_x = ma_x, \qquad \sum F_y = ma_y, \qquad \sum F_z = ma_z. \]</div>
+<p>Düşeyde kuvvetler dengedeyse \(a_y=0\) yazılır, bu bir tahmin değil denklemin sonucudur. Yataydaysa net kuvvet \(ma_x\)’e eşittir.</p>
+
+<h3>4.5 Kütle ayrı, ağırlık ayrı</h3>
+<div class="eq">\[ \vec w = m\vec g. \]</div>
+<p>Ağırlık, Dünya’nın cisme uyguladığı kütleçekim kuvvetidir. Yönü aşağıdır. \(g\) deniz seviyesinde \(9{,}80\,\mathrm{m/s^2}\) alınır; yükseklikle az da olsa değişir, başka gezegende bambaşka olur. Kütle değişmez.</p>
+<p>Bir cismin “ağırlığı \(500\,\mathrm{N}\)” denmişse kütlesi \(m=500/9{,}80=51{,}0\,\mathrm{kg}\)’dır. Denklemde \(500\) ile \(51\)’i birbirinin yerine koyarsan birim tutmaz ve sayı yaklaşık on kat sapar. Bu, kâğıtta en sık görülen hatadır.</p>
+<p>Aynı kütle Ay’da daha az ağırdır, çünkü orada \(g\) küçüktür. Astronotun “hafiflemesi” kütlesinin azalması değildir.</p>
+
+<h3>4.6 Üçüncü yasa ve yürüyüşün hesabı</h3>
+<p>A cismi B’ye bir kuvvet uyguluyorsa, B de A’ya aynı büyüklükte, zıt yönde bir kuvvet uygular. Ayak topa vurur; top ayağa aynı anda, aynı büyüklükte geri vurur. Roket gazı geri iter; gaz roketi ileri iter.</p>
+<p>Paradoks gibi duran soru şudur: kuvvetler eşitse nasıl ivme olur? Cevap, iki kuvvetin iki ayrı cisimde olmasıdır. Kitabın ivmesi, senin kitaba uyguladığın net kuvvetten gelir. Senin ivmen, kitabın sana uyguladığı kuvvet ile yerin sana uyguladığı sürtünmenin farkından gelir. Aynı diyagramda olmadıkları için birbirini silemezler.</p>
+<p>Yürümek bu yasaya dayanır. Ayak yeri geri iter. Yer, üçüncü yasa gereği ayağı öne iter. Seni öne ivmelendiren dış kuvvet, yerin kuvvetidir. Buzda bu kuvvet küçüktür; yer geri itilemez, sen de ileri gidemezsin.</p>
+<div class="box amber">
+  <div class="label">Çift olmayan şeyler</div>
+  <p>Bir kitabın ağırlığı ile masanın normale kuvveti üçüncü yasa çifti değildir. Ağırlık, Dünya ile kitap arasındadır: Dünya kitabı çeker, kitap Dünya’yı çeker. Normal, masa ile kitap arasındadır. Kitap masaya bastırır, masa kitabı iter. Denge varsa ağırlık ile normal eşit büyüklüktedir; ama eşit olmaları onları çift yapmaz. Çifti, etkileşen iki cismin adından tanı.</p>
+</div>
+
+<h3>4.7 Serbest cisim diyagramı</h3>
+<p>Diyagram, seçilen tek cismin yerine bir nokta koyup yalnız ona gelen kuvvetleri oklarla çizmektir. Slayttaki koşucu ve basketbolcu, kuralların resmidir.</p>
+<ul>
+  <li>Yalnız seçtiğin cisme etki eden kuvvetler. Cismin başkasına uyguladığı kuvvet başka diyagramdadır.</li>
+  <li>Ağırlık her zaman. Temas varsa normal. İp varsa gerilme. Yüzey kaydırıyorsa veya kaydırmaya çalışıyorsa sürtünme.</li>
+  <li>Hız oku, ivme oku, “\(ma\)” oku kuvvet değildir. İvmeyi eksenin yanına küçük bir not olarak yaz; diyagramın içine kuvvet gibi koyma.</li>
+  <li>Bir kuvveti hem tam ok hem bileşen ok olarak üst üste sayma. Bileşenleri kesikli çizip denkleme onları yaz, tam oku denkleme tekrar koyma.</li>
+  <li>Eksenleri diyagramın üstüne çiz. Eğik düzlemde ekseni yüzeye paralel almak, sinüs ile kosinüsü yerli yerine koyar.</li>
+</ul>
+<p>Çıkış takozundaki koşucu: takozun kuvveti eğiktir. Düşey bileşeni ağırlığın bir kısmını taşır, yatay bileşeni koşucuyu öne ivmelendirir. Havada, takozla teması kesilmiş oyuncu yalnız ağırlığını taşır; serbest düşen bir cisimdir. Sıçramak üzere yere basan oyuncuda normal, ağırlıktan büyüktür, çünkü yukarı ivme vardır. Normalin büyümesi, oyuncunun yeri daha sert itmesinin üçüncü yasa karşılığıdır.</p>
+
+<div class="fig">
+<svg width="340" height="150" viewBox="0 0 340 150">
+  <line x1="40" y1="110" x2="160" y2="110" stroke="#1c2430" stroke-width="1.5"/>
+  <circle cx="100" cy="78" r="3" fill="#16324f"/>
+  <line x1="100" y1="78" x2="100" y2="28" stroke="#0f5f5c" stroke-width="2"/>
+  <polygon points="100,22 96,32 104,32" fill="#0f5f5c"/>
+  <line x1="100" y1="78" x2="100" y2="128" stroke="#8d2f2f" stroke-width="2"/>
+  <polygon points="100,134 96,124 104,124" fill="#8d2f2f"/>
+  <text x="108" y="40" font-size="12" fill="#0f5f5c">n</text>
+  <text x="108" y="124" font-size="12" fill="#8d2f2f">w</text>
+  <text x="40" y="20" font-size="11" fill="#4d5b6a">Denge: n = w</text>
+  <line x1="210" y1="110" x2="330" y2="110" stroke="#1c2430" stroke-width="1.5"/>
+  <circle cx="270" cy="78" r="3" fill="#16324f"/>
+  <line x1="270" y1="78" x2="270" y2="18" stroke="#0f5f5c" stroke-width="2"/>
+  <polygon points="270,12 266,22 274,22" fill="#0f5f5c"/>
+  <line x1="270" y1="78" x2="270" y2="118" stroke="#8d2f2f" stroke-width="2"/>
+  <polygon points="270,124 266,114 274,114" fill="#8d2f2f"/>
+  <line x1="270" y1="78" x2="318" y2="78" stroke="#1e4d73" stroke-width="2"/>
+  <polygon points="324,78 314,74 314,82" fill="#1e4d73"/>
+  <text x="278" y="32" font-size="12" fill="#0f5f5c">n</text>
+  <text x="278" y="116" font-size="12" fill="#8d2f2f">w</text>
+  <text x="300" y="72" font-size="12" fill="#1e4d73">F</text>
+  <text x="200" y="20" font-size="11" fill="#4d5b6a">n = w,  F = ma</text>
+</svg>
+<p class="cap">Yatay zemin. Solda denge, sağda yatay ivme. Düşey denklem iki şekilde de \(n-w=0\)’dır.</p>
+</div>
+
+<h2 class="chapter">Bölüm 5 · Yasayı düzeneğe bağlamak</h2>
+<h3>5.1 Parçacık gibi düşünmek</h3>
+<p>Bu bölümde cisim, dönmesi işin içine katılmadan bir nokta sayılır. Kuvvetler o noktaya taşınır. İp kütlesiz ve gerilmez kabul edilir; makara sürtünmesiz ve kütlesizse ipteki gerilme makaranın iki yanında aynıdır, yalnız yön değiştirir. Bu idealleştirmeler soruda “hafif ip”, “sürtünmesiz makara” diye geçer. Söylenmemişse de dersin varsayılanıdır.</p>
+
+<h3>5.2 Denge stratejisi</h3>
+<p>Cisim duruyordur ya da sabit hızla gitmektedir. İlke birinci yasadır.</p>
+<ol>
+  <li>Şekli çiz. Her denge hâlindeki cisim için ayrı diyagram.</li>
+  <li>Temas eden ve uzaktan çeken her şeyi sor. Kütle verildiyse ağırlık \(w=mg\).</li>
+  <li>Diyagramda yalnız o cisme gelen kuvvetler kalsın.</li>
+  <li>Eksen seç, şekle işle.</li>
+  <li>Her kuvvetin bileşenini yaz. \(\sum F_x=0\) ve \(\sum F_y=0\) ayrı ayrı.</li>
+  <li>İki cisim birbirine ip ile bağlıysa gerilmeleri üçüncü yasayla eşitle.</li>
+  <li>Bilinmeyen sayısı kadar bağımsız denklem yoksa model eksiktir. Varsa çöz, sonra büyüklük ve işaret makul mü bak.</li>
+</ol>
+<p>Motoru tutan halka, bunun tipik hâlidir. Motorun ağırlığı düşey ipi aşağı çeker. Halka kütlesiz sayılırsa halkadaki net kuvvet sıfır olmak zorundadır; yoksa \(a=F/m\) sonsuz olurdu. Bu yüzden düğüm problemlerinde düğüm her zaman dengededir. Düşey ipin gerilmesi ağırlığa eşittir. Yatay ip ile eğik ip, bu düşey yükü bileşenleriyle paylaşır. Açı düşeyden mi yataydan mı verilmiş, denklemi yazmadan önce okun işaretlenir. \(60^\circ\) düşeyden ise kosinüs düşey bileşendedir; yataydan ise sinüs düşey bileşendedir.</p>
+<p>Rampa üstündeki araba ile asılı kova, iki diyagram ister. Rampada eksen yüzeye paralel seçilirse arabanın ağırlığının yüzeye paralel bileşeni \(w_1\sin\theta\), dik bileşeni \(w_1\cos\theta\)’dır. Sürtünme yok ve denge varsa ip, paralel bileşeni olduğu gibi taşır: \(T=w_1\sin\theta\). Kova tarafında \(T=w_2\). İkisi eşitlenince \(w_2=w_1\sin\theta\). \(\theta=0\) olursa kova ağırlığı sıfır çıkar; düz yolda sürtünmesiz arabayı tutmak için kuvvet gerekmez. Bu limit, denklemin sağlamlık testidir.</p>
+
+<h3>5.3 Dinamik stratejisi</h3>
+<p>Net kuvvet sıfır değilse ikinci yasa yazılır. Sıra dengeyle aynıdır; sağ tarafa \(ma\) gelir.</p>
+<ol>
+  <li>Hareket eden her cismin diyagramı. Eksen, ivmenin bir bileşeni mümkün olduğunca tek eksene binsin diye seçilir.</li>
+  <li>Bilinen ve bilinmeyen listesi. Hedef değişken işaretlenir.</li>
+  <li>Her cisim, her eksen için bir denklem. İp ortakysa ivme büyüklükleri eşittir; bunu ayrı bir denklem gibi yaz.</li>
+  <li>Cebiri bitir, sonra sayıyı koy. İşaret: seçtiğin pozitif yöne ters çıkan ivme, hareketin o yönde yavaşladığı anlamına gelir.</li>
+</ol>
+<p>Sürtünmesiz buz üstündeki tekneyi rüzgâr yatay iter. Düşeyde \(n-mg=0\). Yatayda \(F_w=ma\). Normal, yatay ivmeye hiç girmez. Sürtünme eklenirse yatay denklem \(F_w-f_k=ma\) olur; \(f_k\) hıza terstir ve \(f_k=\mu_k n=\mu_k mg\).</p>
+<p>Aşağı inen ama yavaşlayan asansörde hız aşağı, ivme yukarıdır. \(+y\) yukarı seçilirse \(v_{0y}\) negatif, \(\Delta y\) negatif, \(a_y\) pozitiftir. Kinematik:</p>
+<div class="eq">\[ v_y^2 = v_{0y}^2 + 2a_y\Delta y. \]</div>
+<p>Sonra \(T-mg=ma_y\), yani \(T=m(g+a_y)\). Kablo ağırlıktan daha büyük bir kuvvet uygular. Sabit hızla inseydi \(a_y=0\) ve \(T=mg\) olurdu. Serbest düşseydi \(T=0\).</p>
+<p>Hava kızaklı düzenekte kızak yatay, asılı kütle düşey hareket eder. İp gerilmez olduğu için ivme büyüklükleri eşittir. Kızakta \(T=m_1 a\). Asılı kütlede \(m_2 g-T=m_2 a\). Toplarsan ip iç kuvvet gibi düşer:</p>
+<div class="eq">\[ a=\frac{m_2 g}{m_1+m_2}, \qquad T=\frac{m_1 m_2 g}{m_1+m_2}. \]</div>
+<p>\(T\), \(m_2 g\)’den küçüktür; olmasaydı asılı kütle ivmelenemezdi. \(m_1\to 0\) ise \(a\to g\) ve \(T\to 0\): küçük halka neredeyse serbest düşer. Bu da limit testidir.</p>
+<div class="box teal">
+  <div class="label">Kızak bir an durursa gerilme değişir mi?</div>
+  <p>Slaytın sorduğu kavram sorusu. Kızak sola itilip bırakılır, bir an hızı sıfır olur, ip hâlâ gergindir. İvme hızın değil kuvvetin sonucudur. Kuvvetler aynı kaldığı sürece ivme, hız sıfır olsa da aynıdır. Gerilme, hızın sıfır olduğu o anda da aynı \(T\)’dir.</p>
+</div>
+
+<h3>5.4 Görünür ağırlık</h3>
+<p>Tartı, seni Dünya’nın çektiği kuvveti doğrudan okumaz. Ayaklarının tartıya bastığı normalin karşıtını okur. \(+y\) yukarı ise</p>
+<div class="eq">\[ n = m(g+a_y). \]</div>
+<p>Yukarı hızlanan kabinde tartı büyük okur. Aşağı hızlanan kabinde küçük okur. \(a_y=-g\) olunca okuma sıfırdır. His, ağırlığın yok olduğu hissidir; kütleçekim kuvveti durmaktadır. Yörüngedeki araç da sürekli düşer, kabin de insan da aynı ivmeyle. Aralarında normal kalmaz.</p>
+
+<h3>5.5 Sürtünme</h3>
+<p>Sürtünme, iki yüzeyin molekülleri arasındaki etkileşimdir. Makroskopik model iki parçadır.</p>
+<p><strong>Statik.</strong> Göreli kayma yoktur. Sürtünme, kaymayı başlatacak kuvvete kadar büyür, o değeri aşamaz:</p>
+<div class="eq">\[ 0 \le f_s \le \mu_s n. \]</div>
+<p>Yönü, kayma eğiliminin tersinedir. Büyüklüğü \(\mu_s n\) değildir; denge ne istiyorsa odur, ta ki tavan aşılıncaya kadar. Sandığı \(50\,\mathrm{N}\) ile çekip yerinden oynatamıyorsan \(f_s=50\,\mathrm{N}\)’dur, \(\mu_s n\) bundan büyük veya eşittir.</p>
+<p><strong>Kinetik.</strong> Kayma vardır. Büyüklük artık belirlidir:</p>
+<div class="eq">\[ f_k = \mu_k n. \]</div>
+<p>Yön, göreli hızın tersinedir. Bu dersin modelinde \(\mu_k\) hıza bağlı değildir ve çoğu malzeme çiftinde \(\mu_s&gt;\mu_k\)’dır. Slayttaki sandık tam bu sayıyı gösterir: harekete geçirmek için \(230\,\mathrm{N}\), sabit hızda tutmak için \(200\,\mathrm{N}\), ağırlık \(500\,\mathrm{N}\). Eşikte \((f_s)_{\max}=230\,\mathrm{N}\), \(n=500\,\mathrm{N}\), \(\mu_s=0{,}460\). Sabit hızda net kuvvet sıfır olduğundan \(f_k=200\,\mathrm{N}\), \(\mu_k=0{,}400\).</p>
+<p>Cam sileceğinin kuru camda ötmesi, statik ile kinetiğin art arda gelişidir. Silecek bir an yapışır (statik), motor maksimumu aşınca kayar (kinetik), yavaşlayınca yine yapışır. Islak camda sürtünme düşer, yapışma olmaz, ses kesilir.</p>
+<p>Açılı çekişte diyagram yeniden kurulur. \(30^\circ\) yukarı çekilen \(500\,\mathrm{N}\)’luk sandıkta</p>
+<div class="eq">\[ n + T\sin 30^\circ = 500\,\mathrm{N}, \qquad T\cos 30^\circ - \mu_k n = ma. \]</div>
+<p>Sabit hızda \(a=0\). Normal, ağırlıktan küçüktür. Çekişin bir kısmı yükü hafifletir, kalanı sürtünmeyi yener. Sayılar çözüm kağıdındadır: \(\mu_k=0{,}40\) iken sabit hız için \(T=188\,\mathrm{N}\).</p>
+<p>Eğik düzlemde açıyı büyütünce paralel bileşen \(mg\sin\theta\) artar, normal \(mg\cos\theta\) azalır, statik tavan da azalır. İkisi \(\tan\theta=\mu_s\) noktasında karşılaşır. Daha dik yolda cisim kendiliğinden kayar.</p>
+
+<h3>5.6 Akışkan direnci</h3>
+<p>Hava ve su, hıza zıt bir direnç uygular. Sürat büyüdükçe direnç büyür. Düşen cisimde</p>
+<div class="eq">\[ ma = mg - f(v). \]</div>
+<p>Başlangıçta \(v=0\), \(f=0\), ivme \(g\)’dir. Sonra \(f\) büyür, ivme küçülür. \(f(v_t)=mg\) olunca ivme sıfırlanır. Grafikte hız, \(v_t\) yatay doğrusuna yanaşır; dirençsiz düşüşte ise doğru boyunca artmaya devam ederdi.</p>
+<p>Yavaş ve küçük cisimde direnç süratle doğrusaldır: \(f=bv\), \(b&gt;0\). O zaman \(v_t=mg/b\). Durgunluktan bırakılırsa diferansiyel denklem \(m\,dv/dt=mg-bv\) ayrılır ve</p>
+<div class="eq">\[ v(t)=v_t\left(1-e^{-t/\tau}\right), \qquad \tau=m/b, \qquad v_t=mg/b. \]</div>
+<p>Bir zaman sabiti \(\tau\) sonra hız, limitin yaklaşık yüzde 63’üne varır. Beş \(\tau\) sonra fiilen limite oturmuştur.</p>
+<p>Hızlı ve iri cisimde, paraşütsüz serbest düşüş gibi, direnç süratin karesiyle gider: \(f=Dv^2\). Limit \(v_t=\sqrt{mg/D}\). Zamana bağlı çözüm</p>
+<div class="eq">\[ v(t)=v_t\tanh(gt/v_t) \]</div>
+<p>şeklindedir. \(\tanh 0=0\) olduğu için başlangıç doğrudur; argüman büyüyünce \(\tanh\to 1\), hız limite gider. Sınav “limit hızı bulun” diyorsa \(mg=Dv_t^2\) yeter. “Başlangıçta ivme nedir” diyorsa cevap \(g\)’dir, çünkü direnç henüz yoktur.</p>
+
+<h3>5.7 Çember</h3>
+<p>Sabit süratle çember çizmenin ivmesi neden merkeze bakar? Konum, açısal hız \(\omega\) sabitken</p>
+<div class="eq">\[ x=R\cos\omega t, \qquad y=R\sin\omega t. \]</div>
+<p>Bir kez türev, hızdır:</p>
+<div class="eq">\[ v_x=-R\omega\sin\omega t, \qquad v_y=R\omega\cos\omega t, \qquad v=R\omega. \]</div>
+<p>İkinci türev ivmedir:</p>
+<div class="eq">\[ a_x=-R\omega^2\cos\omega t=-\omega^2 x, \qquad a_y=-\omega^2 y. \]</div>
+<p>Yani \(\vec a=-\omega^2\vec r\). İvme, konum vektörünün tersine, merkeze bakar. Büyüklüğü \(\omega^2 R=v^2/R\)’dir. Newton’un ikinci yasası bu ivmeyi net kuvvete bağlar:</p>
+<div class="eq">\[ \sum F_{\text{merkeze}} = m\frac{v^2}{R}. \]</div>
+<p>“Merkezcil kuvvet” diye ayrı bir doğa kuvveti yoktur. İp, sürtünme, normalin yatay bileşeni, bunların toplamı merkeze \(mv^2/R\) ediyorsa çember çizilir.</p>
+<p>Yatay, sürtünmesiz buzda ipin ucundaki kızak: düşeyde \(n=mg\), yatayda ipin kuvveti tek başına \(F=mv^2/R\). İp kopunca yatay net kuvvet sıfırlanır. Kızak, koptuğu noktadaki teğet boyunca, o andaki süratiyle doğru gider. Dışarı savrulmaz.</p>
+<p>Konik sarkaçta ip hem düşeyi hem radyali taşır. İp düşeyle \(\beta\) açısı yapıyorsa, \(+x\) merkeze:</p>
+<div class="eq">\[ T\cos\beta=mg, \qquad T\sin\beta=m v^2/R, \qquad R=L\sin\beta. \]</div>
+<p>Bölünce \(\tan\beta=v^2/(Rg)\). Gerilme \(T=mg/\cos\beta\), ağırlıktan büyüktür; \(\beta\) büyüdükçe ip daha çok gerilir. Periyot \(2\pi\sqrt{L\cos\beta/g}\) çıkar ve kütleye bağlı değildir.</p>
+
+<h3>5.8 Viraj</h3>
+<p>Düz virajda aracı çemberde tutan kuvvet, lastiğin statik sürtünmesidir. Tekerlek yana kaymadığı sürece sürtünme statiktir; kinetik değildir. Kayma eşiğinde</p>
+<div class="eq">\[ \mu_s mg = m v^2/R, \qquad v_{\max}=\sqrt{\mu_s g R}. \]</div>
+<p>Islak yolda \(\mu_s\) düşer, aynı virajın güvenli hızı düşer. Kütle iki taraftan silinir: daha ağır otomobil, aynı lastikle aynı limit hıza sahiptir. Bu, denklemin sürprizli ama doğru sonucudur.</p>
+<p>Sürtünmesiz banket, buzda da dönülsün diye yolu eğer. Normal, yüzeye dik olduğu için artık düşey değildir. Yatay bileşeni merkeze, düşey bileşeni ağırlığa karşı durur:</p>
+<div class="eq">\[ n\sin\beta = mv^2/R, \qquad n\cos\beta = mg. \]</div>
+<p>Bölüm \(\tan\beta=v^2/(Rg)\) verir. Açı hıza göre biçilir. O hızın dışında sürtünme yoktur, araç tasarım çemberinde kalamaz. Uçak virajı da aynı iki denklemdir; normalin yerini kanadın taşıma kuvveti alır.</p>
+<p>Sürtünme de varsa statik sürtünme, hıza göre yokuş aşağı ya da yokuş yukarı bakar. En yüksek ve en düşük hız formül kağıdındadır. \(\mu_s=0\) konunca ikisi de sürtünmesiz sonuca iner. Slaytın çözdüğü örnek sürtünmesiz olandır; sürtünmeli biçim, aynı serbest cismin bir adım ötesidir.</p>
+
+<h3>5.9 Dört temel kuvvet</h3>
+<p>Bugünkü anlayışta bütün kuvvetler dört etkileşimin görünüşüdür. Kütleçekim, kütleli her şeyi çeker, menzili sonsuzdur, dördün en zayıfıdır. Elektromanyetik etkileşim yükler arasındadır; temas kuvvetleri buradan gelir. Yeğin etkileşim atom çekirdeğini bir arada tutar, menzili çekirdek boyutundadır. Zayıf etkileşim bazı bozunumlardadır, o da kısa menzillidir. Dersin newton’ları, bu dördün günlük ölçekte görünen yüzüdür.</p>
+
+<h2 class="chapter">Bölüm 6 · İş ve kinetik enerji</h2>
+<h3>6.1 İşin tanımı</h3>
+<p>Bir kuvvet, cismi yer değiştirirken iş yapar. Sabit kuvvet ve düz yer değiştirme için</p>
+<div class="eq">\[ W = Fs\cos\phi = \vec F\cdot\vec s. \]</div>
+<p>\(\phi\), iki vektörün arasındaki açıdır. Birimi joule’dür: \(1\,\mathrm{J}=1\,\mathrm{N\cdot m}\). \(1\,\mathrm{N}\)’luk cismi sabit hızla \(1\,\mathrm{m}\) yukarı kaldırmak \(1\,\mathrm{J}\) iştir.</p>
+<p>İş skalerdir, negatif olabilir. Kuvvet yer değiştirme ile aynı yarıya bakıyorsa pozitif, ters yarıya bakıyorsa negatif, dikse sıfırdır. Arabayı iten kişi pozitif iş yapar. Sürtünme, harekete ters olduğu için negatif iş yapar. Yürüyen insanın yerden gördüğü normal, hıza dik olduğu için iş yapmaz.</p>
+<p>Birden fazla kuvvet varsa her birinin işi ayrı hesaplanır. Toplam iş, bu sayıların cebirsel toplamıdır. Toplam pozitifse sürat artar, negatifse azalır, sıfırsa sürat değişmez. Sabit hızlı kızakta traktörün pozitif işi ile sürtünmenin negatif işi birbirini götürebilir; o zaman kinetik enerji sabit kalır.</p>
+
+<h3>6.2 Kinetik enerji ve teoremin türetilişi</h3>
+<div class="eq">\[ K = \tfrac12 mv^2. \]</div>
+<p>\(K\) skalerdir, yöne bağlı değildir, duran cisimde sıfırdır, başka hiçbir yerde negatif olamaz. Kütle iki kat olursa \(K\) iki kat olur. Sürat iki kat olursa \(K\) dört kat olur. Birimi joule’dür; iş ile aynı birim, tesadüf değildir.</p>
+<p>Teorem, ikinci yasadan çıkar. Düz çizgide, kuvvet hareket boyunca:</p>
+<div class="eq">\[ W = \int_{x_1}^{x_2} F_x\,dx = \int_{x_1}^{x_2} m a_x\,dx. \]</div>
+<p>İvme \(a_x=dv_x/dt\), ve \(dx=v_x\,dt\) olduğu için \(a_x\,dx = v_x\,dv_x\). Zincir kuralının ta kendisi:</p>
+<div class="eq">\[ W = \int_{v_1}^{v_2} m v\,dv = \tfrac12 mv_2^2 - \tfrac12 mv_1^2 = K_2-K_1. \]</div>
+<p>Birden fazla kuvvet varsa sol tarafa onların toplamı gelir:</p>
+<div class="eq">\[ W_{\mathrm{top}} = K_2 - K_1. \]</div>
+<p>Bu, iş–enerji teoremidir. Zaman denklemi yazmadan, kuvvetler ve yol biliniyorsa sürat buradan bulunur. Tersine, süratler biliniyorsa toplam iş bulunur, tek tek kuvvetler ayrılmasa bile.</p>
+<p>Slayt 6.2 ve 6.3 bu teoremi art arda kullanır. Traktör \(5000\,\mathrm{N}\) ile \(36{,}9^\circ\) yukarıdan \(20\,\mathrm{m}\) çeker. \(\cos 36{,}9^\circ=0{,}800\), \(\sin 36{,}9^\circ=0{,}600\) alınır; açı bilerek 3-4-5 üçgeninden seçilmiştir. Traktörün işi \(5000\times 0{,}800\times 20=8{,}00\times 10^4\,\mathrm{J}\). Sürtünme \(3500\,\mathrm{N}\) ve harekete ters: \(-7{,}00\times 10^4\,\mathrm{J}\). Ağırlık ve normal yer değiştirmeye dik: işleri sıfır. Toplam \(1{,}00\times 10^4\,\mathrm{J}\). Ağırlık \(14700\,\mathrm{N}\) ise kütle \(1500\,\mathrm{kg}\)’dır. Başlangıç hızı \(2{,}0\,\mathrm{m/s}\) ise</p>
+<div class="eq">\[ 1{,}00\times 10^4 = \tfrac12(1500)v_2^2 - \tfrac12(1500)(2{,}0)^2, \]</div>
+<p>buradan \(v_2=4{,}16\,\mathrm{m/s}\). Normalin büyüklüğü sıfır değildir: \(n=11700\,\mathrm{N}\). Yine de işi sıfırdır, çünkü \(\phi=90^\circ\).</p>
+
+<h3>6.3 Değişken kuvvet ve yay</h3>
+<p>Kuvvet sabit değilse yol küçük parçalara bölünür, her parçada \(F_x\) yaklaşık sabit sayılır, \(F_x\Delta x\) toplanır. Parça sayısı sonsuza gidince toplam, integral olur. \(F_x\)–\(x\) grafiğinde bu toplam, eğrinin altındaki alandır. Eksenin altındaki alan negatiftir.</p>
+<p>İdeal yay, uzama veya sıkışmayla orantılı geri çağırır. Yayın cisme uyguladığı kuvvet \(F_x=-kx\)’tir. Yayı geren elin yaya uyguladığı kuvvet, yavaş germe sırasında \(+kx\)’tir. Elin yaptığı iş, \(0\)’dan \(X\)’e üçgenin alanıdır:</p>
+<div class="eq">\[ W=\int_0^X kx\,dx=\tfrac12 kX^2. \]</div>
+<p>Slayt ekseni yukarı seçip yayı aşağı bastırınca hem \(F_x\) hem \(\Delta x\) negatif olur. İntegralin içindeki çarpım yine pozitiftir. Fiziksel sonuç değişmez: yayı şekilden çıkarmak için üzerine pozitif iş yapılır, enerji yayda birikir.</p>
+<p>Kızak, sıkışmamış yaya \(v_1\) ile çarpıp en çok \(A\) kadar sıkıştırıyorsa, sürtünmesiz yatay yolda yerçekimi ve normal iş yapmaz. İş–enerji:</p>
+<div class="eq">\[ 0-\tfrac12 mv_1^2 = W_{\text{yay}} = -\tfrac12 kA^2, \]</div>
+<p>yani \(\tfrac12 mv_1^2=\tfrac12 kA^2\). Sürtünme varsa yayın işine ek olarak \(W_f=-\mu_k mg A\) yazılır, çünkü sıkışma boyunca sürtünme sabit büyüklükte ve yer değiştirmeye terstir. Bilinmeyen \(A\) ikinci dereceden denklemde kalır. Sürtünme enerji götürdüğü için sıkışma, sürtünmesiz değerden küçüktür.</p>
+
+<h3>6.4 Eğri yol</h3>
+<p>Yol eğri, kuvvet hem büyüklük hem yön değiştiriyorsa iş, çizgi integralidir: her küçücük \(d\vec\ell\) parçasıyla kuvvetin skaler çarpımı toplanır. Sabit bir kuvvet için bu integral, yol ne kadar kıvrılırsa kıvrılsın \(\vec F\cdot\Delta\vec r\)’ye eşittir. Yalnız uçlar kalır.</p>
+<p>Salıncakta ip gerilmesi her an harekete diktir, işi sıfırdır. Yatay ve sabit bir itme \(F\), salıncak \(\theta\) açısına gelene kadar \(FR\sin\theta\) iş yapar; çünkü yatay net yer değiştirme \(R\sin\theta\)’dır. Yerçekimi aynı anda \(-mgR(1-\cos\theta)\) iş yapar, çünkü yükseklik \(R(1-\cos\theta)\) artar. Başlangıçta durgunsa kinetik enerji, bu iki işin toplamıdır. İtme, yükseklikte biriken potansiyeli karşılamaya yetmiyorsa cisim o açıya varamaz; kinetik enerji negatif çıkıyorsa hesap değil, erişilebilirlik bozulmuştur.</p>
+
+<h3>6.5 Güç</h3>
+<p>Güç, işin yapılma hızıdır.</p>
+<div class="eq">\[ P_{\mathrm{ort}}=\frac{\Delta W}{\Delta t}, \qquad P=\frac{dW}{dt}=\vec F\cdot\vec v. \]</div>
+<p>Bir watt, saniyede bir joule’dür. Beygir gücü \(1\,\mathrm{hp}=746\,\mathrm{W}\). Aynı kutuyu yavaş veya hızlı kaldırmak aynı işi, farklı güçle yapar. Hızlı kaldırmada \(v\) büyük olduğu için \(P=Fv\) büyüktür.</p>
+<p>Sabit hızla yükselen asansörde motorun çekme kuvveti ağırlığa eşittir, \(P=mgv\). Aynı asansör yukarı ivmeleniyorsa kuvvet \(m(g+a)\)’dır ve aynı andaki hızla çarpılır. Sabit kuvvetle duran bir arabayı \(v\) süratine çıkarmak \(\tfrac12 mv^2\) iş ister. Bu iş \(t\) saniyede olduysa ortalama güç \((\tfrac12 mv^2)/t\)’dir. Yolun sonundaki anlık güç \(mav\)’dir ve, sabit ivmede \(v=at\) olduğu için, ortalamanın tam iki katıdır.</p>
+
+<h2 class="chapter">Bölüm 7 · Potansiyel enerji</h2>
+<h3>7.1 Yerçekimi potansiyeli</h3>
+<p>Yerçekiminin işi yalnız yükseklik farkına bağlıdır. Bu, işi bir fonksiyonun farkı olarak yazmaya izin verir. \(+y\) yukarı ise yerçekimi kuvvetinin \(y\) bileşeni \(-mg\)’dir.</p>
+<div class="eq">\[ W_{\mathrm{grav}}=\int_{y_1}^{y_2}(-mg)\,dy = mgy_1-mgy_2. \]</div>
+<p>Potansiyel enerjiyi</p>
+<div class="eq">\[ U_g = mgy \]</div>
+<p>diye tanımlarsak \(W_{\mathrm{grav}}=-\Delta U_g\) olur. Yukarı çıkınca \(y\) artar, yerçekimi negatif iş yapar, potansiyel artar. Aşağı inince potansiyel kinetiğe döner, top hızlanır. Basketbol topunun çemberden inişi bu cümlenin resmidir.</p>
+<p>\(U_g\)’ye bir sabit eklemek \(\Delta U\)’yu değiştirmez. Sıfır yüksekliği istediğin yere konur. Aynı problemde bir kez konur, iki noktada da aynı sıfır kullanılır. Eğri yolda da \(W_{\mathrm{grav}}=mgy_1-mgy_2\) geçerlidir; patikanın kıvrımı değil, uçların yüksekliği vardır.</p>
+
+<h3>7.2 Mekanik enerji</h3>
+<p>Mekanik enerji, kinetik ile potansiyelin toplamıdır: \(E=K+U\). Yalnız yerçekimi iş yapıyorsa iş–enerji teoremi \(W_{\mathrm{grav}}=\Delta K\) olur. Soldaki iş \(-\Delta U\) olduğuna göre \(\Delta K+\Delta U=0\), yani</p>
+<div class="eq">\[ K_1+U_1 = K_2+U_2. \]</div>
+<p>Buna mekanik enerjinin korunumu denir. Korunan bir nicelik, sürecin iki ucunda aynı sayıya sahiptir.</p>
+<p>Top elden \(20{,}0\,\mathrm{m/s}\) ile ve \(y=0\)’dan çıkıyorsa, tepe noktasında hız sıfırdır:</p>
+<div class="eq">\[ \tfrac12 m(20{,}0)^2 = mgy_{\text{tepe}}, \qquad y_{\text{tepe}}=\frac{v^2}{2g}=20{,}4\,\mathrm{m}. \]</div>
+<p>Kütle sadeleşir. \(15{,}0\,\mathrm{m}\) yükseklikte kinetik, toplam ile \(mgh\)’nin farkıdır; sürat \(10{,}3\,\mathrm{m/s}\) çıkar. Top henüz eldeyken, \(y=-0{,}50\,\mathrm{m}\)’den \(y=0\)’a ve durgunluktan \(20{,}0\,\mathrm{m/s}\)’ye çıkarken eli de iş yapar. O aralıkta mekanik enerji korunmaz. Elin işi, kinetikteki artış artı potansiyeldeki artıştır.</p>
+<p>İki özdeş top aynı noktadan aynı süratle, farklı açılarla fırlatılırsa toplam \(E\) aynıdır. \(U\) yalnız \(y\)’ye bağlı olduğu için aynı yükseklikte \(K\), dolayısıyla sürat, aynıdır. Hız vektörü aynı değildir: yatay bileşenler farklı, düşey bileşenler de farklı olabilir, kareleri toplamı aynı kalır. Hava direnci olsaydı bu sonuç bozulurdu, çünkü direnç yola bağlı iş yapar. Slayt 7.3’ün çubuk grafikleri tam bunu gösterir: \(y=0\)’da enerji bütünüyle kinetik, \(y=h\)’de bir kısmı potansiyel, toplam çubuk aynı uzunluktadır.</p>
+
+<h3>7.3 Korunumsuz iş</h3>
+<p>Yerçekiminden başka bir kuvvet de iş yapıyorsa onun işi denklemde ayrı durur:</p>
+<div class="eq">\[ K_1+U_1+W_{\mathrm{other}}=K_2+U_2. \]</div>
+<p>Paraşütçü sabit süratle alçalırken \(K\) sabittir, \(U_g\) azalır. Hava direnci yer değiştirmeye terstir, \(W_{\mathrm{other}}&lt;0\)’dır. Azalan potansiyel, direncin negatif işine gider. Mekanik enerji korunmaz; toplam enerji korunur, fark iç enerjiye, yani havanın ve kumaşın ısınmasına yazılır:</p>
+<div class="eq">\[ \Delta K+\Delta U+\Delta U_{\mathrm{int}}=0. \]</div>
+
+<h3>7.4 Kaykay ve rampa</h3>
+<p>Çeyrek dairelik kaykay pistinde, tepede duran kaykaycı dipte hızlanır. Normal, her noktada harekete dik olduğu için iş yapmaz. Yalnız yerçekimi iş yapar, enerji korunur. Tepe \(y=R\), dip \(y=0\), \(v_1=0\):</p>
+<div class="eq">\[ mgR=\tfrac12 mv^2, \qquad v=\sqrt{2gR}. \]</div>
+<p>\(R=3{,}00\,\mathrm{m}\) ise \(v=7{,}67\,\mathrm{m/s}\). Dipte “normal kaç” diye sorulursa enerji susar. O anda çember dinamiği yazılır. Merkeze, yani yukarıya, \(n-mg=mv^2/R\). \(v^2=2gR\) olduğu için \(n-mg=2mg\), \(n=3mg\). Enerji sürati, Newton o andaki kuvveti verir. İkisini birbirine rakip sanma.</p>
+<p>Aynı yolda sabit büyüklükte bir sürtünme varsa, sürtünme yola teğet ve hıza terstir. Yay uzunluğu \(\pi R/2\)’dir. \(W_f=-f(\pi R/2)\). Bu negatif iş, dipteki kinetikten düşülür. Mekanik enerji azalmıştır; azalan pay \(\Delta U_{\mathrm{int}}\)’dir. Sürtünme \(\mu_k n\) biçimindeyse normal eğri boyunca değişir, \(f\) sabit değildir, iş için integral gerekir. Slayt düzeyindeki sayısal soru ya sabit bir \(f\) verir ya da işi hazır verir.</p>
+<p>Eğik düzlemde çıkıp geri inen sandık, sürtünmenin iki kez negatif iş yaptığını gösterir. Yukarı giderken sürtünme aşağı, aşağı inerken sürtünme yukarı bakar; iki durumda da hıza terstir. Gidiş:</p>
+<div class="eq">\[ \tfrac12 mv_1^2 = mgh + \mu_k mg\cos\theta\cdot s, \qquad h=s\sin\theta. \]</div>
+<p>Dönüşte başlangıç kinetiği sıfırdır, sürtünme yine enerji götürür:</p>
+<div class="eq">\[ \tfrac12 mv_3^2 = mgh - \mu_k mg\cos\theta\cdot s. \]</div>
+<p>\(v_3&lt;v_1\). Sürtünmesiz olsaydı eşit olurlardı. “Geldiği hızla döner” cümlesi yalnız korunumlu kuvvetler için doğrudur.</p>
+
+<h3>7.5 Esnek potansiyel</h3>
+<p>Şekil değiştirdikten sonra eski hâline dönen cisme esnek denir. İdeal yay böyle modellenir. Yayda biriken enerji</p>
+<div class="eq">\[ U_{\mathrm{el}}=\tfrac12 kx^2 \]</div>
+<p>olur. \(x\), gerilmemiş boydan ölçülen uzama veya sıkışmadır. İkisi de pozitiftir, çünkü kare vardır. \(x=0\)’da enerji sıfırdır; grafik bir paraboldür. Aşil tendonu koşarken bu yayı oynatır: basışta enerji biriktirir, itişte geri verir, kasın yapacağı iş azalır.</p>
+<p>Yayın blok üstünde yaptığı iş, blok yayılırken pozitif, sıkışırken negatiftir; her iki durumda da \(W_{\text{yay}}=-\Delta U_{\mathrm{el}}\)’dir. Hem yerçekimi hem yay varsa potansiyeller toplanır. Toplam \(U=mgy+\tfrac12 kx^2\). Sürtünme yoksa \(K+U\) sabittir.</p>
+<p>Asansör örneği üçünü birden taşır. \(2000\,\mathrm{kg}\)’lık kabin, yaya değdiği anda \(4{,}00\,\mathrm{m/s}\) aşağı hızla gelir. Ray sürtünmesi yukarı doğru sabit \(17000\,\mathrm{N}\). Kabin yayı \(2{,}00\,\mathrm{m}\) sıkıştırıp o anda durur. \(y=0\) en altta, temas anı \(y=2{,}00\,\mathrm{m}\) ve yay orada henüz sıkışmamıştır.</p>
+<div class="eq">\[ \tfrac12 mv_1^2 + mgy_1 + W_f = \tfrac12 k(2{,}00)^2. \]</div>
+<p>\(W_f=-17000\times 2{,}00\,\mathrm{J}\), çünkü sürtünme yer değiştirmeye terstir. Sayılar \(k=1{,}06\times 10^4\,\mathrm{N/m}\) verir. Burada \(v_2=0\) yazdık diye \(a_2=0\) değildir. Yayın o andaki kuvveti \(kx=2{,}12\times 10^4\,\mathrm{N}\), ağırlık \(1{,}96\times 10^4\,\mathrm{N}\)’dur. Yay, kabini geri itmeye hazırdır. Durma, dönüm noktasıdır; denge noktası değildir.</p>
+
+<h3>7.6 Korunumlu kuvvetin dört yüzü</h3>
+<p>Korunumlu kuvvet, kinetik ile potansiyel arasında gidiş gelişe izin verir. Yerçekimi ve yay korunumludur. Şunlar eşdeğerdir: iş bir \(U\) fonksiyonuyla yazılır; iş yola bağlı değildir; aynı yolun dönüşü işi ters çevirir; kapalı turda iş sıfırdır. Sürtünme bunların hiçbirini sağlamaz. Yokuşun hangi tarafından indiğin, sürtünmenin yaptığı işi değiştirir, çünkü yol uzar.</p>
+<p>Lastiğin her dönüşte esnemesi, kauçuğun içindeki korunumsuz sürtünmeyle mekanik enerjiyi iç enerjiye çevirir. Lastik ısınır, basıncı artar. Ölçümün soğukken yapılması bu yüzdendir.</p>
+
+<h3>7.7 Kuvvet, türevin eksisidir</h3>
+<p>Bir boyutta \(W=-\Delta U=\int F_x\,dx\) ise, integralin tersi türevdir:</p>
+<div class="eq">\[ F_x = -\frac{dU}{dx}. \]</div>
+<p>Eksi işaret zorunludur. Yayda \(U=\tfrac12 kx^2\), türev \(kx\), eksi ile \(-kx\). Yerçekiminde \(U=mgy\), türev \(mg\), eksi ile \(-mg\); kuvvet aşağı bakar, potansiyel yukarı büyür. Kuvvet, sistemi düşük potansiyele iter. \(U\) bir yerde dikse kuvvet büyüktür. Eğim sıfırsa kuvvet sıfırdır.</p>
+<p>Üç boyutta her eksen kendi kısmi türevini alır, diğer koordinatlar sabit tutulur:</p>
+<div class="eq">\[ F_x=-\partial U/\partial x,\quad F_y=-\partial U/\partial y,\quad F_z=-\partial U/\partial z, \qquad \vec F=-\nabla U. \]</div>
+<p>\(\nabla U\), \(U\)’nun en hızlı arttığı yöndür. Eksi işaret, kuvveti en hızlı azalışa çevirir. Slayttaki</p>
+<div class="eq">\[ U=\tfrac12 k(x^2+y^2) \]</div>
+<p>fonksiyonunda \(F_x=-kx\), \(F_y=-ky\). Vektör \(-k(x\,\hat\imath+y\,\hat\jmath)\), yani her zaman orijine doğru, büyüklüğü \(kr\)’dir. Orijinde \(U\) minimumdur; denge kararlıdır. Noktayı biraz oynatırsan kuvvet geri çeker.</p>
+
+<h3>7.8 Enerji diyagramı</h3>
+<p>Diyagram, \(U(x)\) eğrisi ile toplam \(E\)’yi aynı eksende gösterir. \(E\) yatay bir doğrudur, çünkü korunumlu sistemde toplam sabittir. Düşey aralık \(E-U\), o noktadaki kinetik enerjidir. Eğri yatay doğruyu kestiği yerde kinetik sıfırdır; cisim döner. Yayın parabolünde bu noktalar \(x=\pm A\)’dır ve \(E=\tfrac12 kA^2\).</p>
+<p>Eğimin sıfır olduğu yer dengedir. Çukur, kararlı dengedir: küçük bir kaydırma, cismi çukura geri çağıran bir kuvvet doğurur. Tepe, kararsız dengedir: hangi yana kayarsa kuvvet o yana büyür, cisim tepeden uzaklaşır. Akrobatın ip üstünde durması kararsızdır; potansiyel, her iki yana da daha düşüktür, küçük bir kaçış düşmeyi büyütür. Düz bir yatay parça nötr dengedir; kaydırırsan yeni yerinde de kuvvet sıfırdır.</p>
+<p>Örnek fonksiyon \(U(x)=x^4-2x^2\) (joule, metre). Türev \(4x^3-4x=4x(x^2-1)\). Kuvvetin sıfır olduğu yerler \(x=0\) ve \(x=\pm 1\). İkinci türev \(12x^2-4\): \(x=0\)’da negatif, tepe, kararsız; \(x=\pm 1\)’de pozitif, çukur, kararlı. \(U(0)=0\), \(U(\pm 1)=-1\,\mathrm{J}\). Toplam enerji \(-0{,}5\,\mathrm{J}\) ise cisim çukurlardan birine hapsolur, ortadan geçemez. Enerji \(0{,}5\,\mathrm{J}\) ise ortadan geçer, iki yana da döner. Diyagram, denklemi çözmeden hareketin kabasını söyler.</p>
+
+<h2 class="chapter">İkisini birden kullanmak</h2>
+<p>Newton, bir andın kuvvetlerini ve ivmesini verir. Enerji, yolun iki ucundaki süratleri, zamanı yazmadan verir. Bir soruda ikisi de istenebilir. Sırayı karıştırma.</p>
+<ul>
+  <li>Sürat, yükseklik, sıkışma: önce enerji. Zaman lazımsa, bulduğun süratten sonra kinematik.</li>
+  <li>Gerilme, normal, “ip kopar mı”, “yol tutar mı”: o andaki Newton. Sürati bilmiyorsan önce enerjiyle bul.</li>
+  <li>Sürtünme sabitse işi \(-\,f s\)’tir, enerji denkleminin içine girer. Sürtünme \(\mu n\) ise ve \(n\) yol boyunca değişmiyorsa yine \(- \mu n s\). \(n\) değişiyorsa işi yol integrali ister; ders çoğu zaman bu hâli sayısal sormaz.</li>
+  <li>Korunumlu kuvveti hem \(W\) hem \(\Delta U\) diye yazmak çift saymadır. Birini seç. Alışkanlık: yerçekimi ve yay potansiyelde, sürtünme ve motor \(W_{\mathrm{other}}\)’da kalsın.</li>
+</ul>
+<div class="box">
+  <div class="label">Bir cümlelik özet</div>
+  <p>Diyagramı çiz, ekseni seç, yasayı buna göre yaz. Dengeyse toplam sıfır, ivme varsa \(ma\), yolun ucu soruluyorsa enerji, çemberse merkeze \(mv^2/R\). İşaret sözleşmesini bir kez ilan et, son satıra kadar değiştirme. Çıkan sayı, \(\mu=0\) veya \(a=0\) limitinde bildiğin basit sonuca inmiyorsa denklemi baştan oku.</p>
+</div>
