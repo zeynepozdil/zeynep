@@ -1,0 +1,209 @@
+<section class="cover">
+  <div>
+    <p class="kicker">Bahçeşehir Üniversitesi · Yazılım Mühendisliği · 1. sınıf</p>
+    <h1>PHY1001 Fizik I<br>Final çalışma haritası</h1>
+    <div class="rule"></div>
+    <p class="sub">Bölüm 4, 5, 6 ve 7. Kuvvet, Newton yasaları, sürtünme, dairesel hareket, iş, kinetik enerji, potansiyel enerji.</p>
+    <p class="meta">
+      Ders slaytları: 04, 05, 06 ve 07 numaralı lecture outline.<br>
+      Hoca kaynağı: University Physics, Hugh D. Young ve Roger A. Freedman.<br>
+      Bu sette dört PDF var. Önce bu haritayı oku; sonra konu anlatımı, formül kağıdı ve soru çözümleri.
+    </p>
+    <div class="cover-cards">
+      <div class="card"><strong>01 · Çalışma haritası</strong><span>Sıra, karar ağacı, slayt örneğinin ne öğrettiği, tuzak listesi.</span></div>
+      <div class="card"><strong>02 · Konu anlatımı</strong><span>Her tanım, işaret, türetme ve “neden böyle” açıklaması.</span></div>
+      <div class="card"><strong>03 · Formül kağıdı</strong><span>Formül, sembol, ne zaman kullanılır, birim ve sık hata.</span></div>
+      <div class="card"><strong>04 · Soru çözümleri</strong><span>Slayttaki 4.1’den 7.14’e kadar aynı yöntemle tam çözüm.</span></div>
+    </div>
+  </div>
+  <p class="small">Bütün sayısal çözümlerde \( g = 9{,}80\,\mathrm{m/s^2} \). Sınav yönergesi 9,8 veya 10 derse onu kullan; yöntem değişmez. Ondalıklar Türkçe yazımla virgüllüdür.</p>
+</section>
+
+<h2>1. Bu finalde ne var, ne yok</h2>
+<p>Yüklediğin dört slayt dosyası kitabın 4, 5, 6 ve 7. bölümleri. Kinematik (konum, hız, ivme tanımları) bu slaytların konusu değil; ama Newton problemlerinin içinde hâlâ kullanılıyor. Özellikle şu üç bağıntı her dinamik sorusunda geri gelir:</p>
+<div class="eq">\[ v = v_0 + at, \qquad x = x_0 + v_0 t + \tfrac12 at^2, \qquad v^2 = v_0^2 + 2a(x-x_0). \]</div>
+<p>Slaytların öğrenme hedefleri, sorulacak beceri listesinin ta kendisi:</p>
+<table>
+  <tr><th>Bölüm</th><th>Sınavda göstermesi beklenen beceri</th></tr>
+  <tr><td>4</td><td>Kuvveti vektör olarak toplamak. Net kuvvet sıfırsa denge. \(\sum\vec F = m\vec a\). Kütle ile ağırlığı ayırmak. Üçüncü yasa çiftini doğru cisme yazmak. Serbest cisim diyagramı.</td></tr>
+  <tr><td>5</td><td>Denge problemi (\(\sum F_x=0\), \(\sum F_y=0\)). İvmeli sistem. Görünür ağırlık. Statik ve kinetik sürtünme. Limit hız. Düzgün dairesel hareket, konik sarkaç, sürtünmesiz banket viraj.</td></tr>
+  <tr><td>6</td><td>Sabit kuvvetin işi, işaret. Kinetik enerji. İş–enerji teoremi. Değişken kuvvetin integrali. Yayın işi. Eğri yolda iş. Ortalama ve anlık güç.</td></tr>
+  <tr><td>7</td><td>Yerçekimi potansiyeli. Mekanik enerji korunumu. Sürtünme iş yapınca enerji dengesi. Esnek potansiyel. Korunumlu kuvvet. \(F_x=-dU/dx\). Enerji diyagramı, kararlı ve kararsız denge.</td></tr>
+</table>
+
+<div class="box amber">
+  <div class="label">Slayt numarası ile kitap örneği</div>
+  <p>Slaytta tek başına duran “5.12”, “6.7”, “7.9” yazıları, hocanın tahtada çözdüğü kitap örnekleridir. Çözüm PDF’sindeki her soru o örneğin düzenine ve, slaytta sayı yazıyorsa, o sayılara göredir. Slaytta yalnız şekil olup kuvvet büyüklüğü yazılmayan yerde sayılar bu set için seçilmiştir; kitabın cevap anahtarındaki sayı oldukları iddia edilmez. Kitabın cümleleri kopyalanmamıştır.</p>
+</div>
+
+<h2>2. Hangi aracı ne zaman açarsın</h2>
+<p>Final sorusunun çoğu, doğru yasayı seçince kısalır. Soruyu okuyunca önce şunu sor: ivme var mı, enerji mi isteniyor, sürat sabit bir çember üzerinde mi?</p>
+<table>
+  <tr><th>Soruda gördüğün</th><th>Kullan</th><th>Kullanma</th></tr>
+  <tr><td>Duruyor veya sabit hızla düz gidiyor. Kuvvet veya gerilme isteniyor.</td><td>Newton 1. \(\sum F_x=0\), \(\sum F_y=0\).</td><td>Enerji. Sabit hızda net iş sıfırdır; gerilmeyi enerji vermez.</td></tr>
+  <tr><td>İvme veriliyor veya isteniyor. Kuvvetler sabit.</td><td>Serbest cisim, sonra \(\sum F_x=ma_x\).</td><td>Kuvveti diyagrama “ma” diye ikinci kez çizmek.</td></tr>
+  <tr><td>Asansör, tartı, “kaç newton okur”.</td><td>\(n=m(g+a_y)\), yukarı pozitif.</td><td>Tartının ağırlığı ölçtüğünü sanmak. Tartı normal kuvveti ölçer.</td></tr>
+  <tr><td>Kaymadan duruyor, “en az \(\mu_s\)” veya “kayar mı”.</td><td>\(f_s\le \mu_s n\). Eşikte eşitlik.</td><td>\(f_s\)’yi her zaman \(\mu_s n\) almak. Dururken sürtünme, gereken kadar olur.</td></tr>
+  <tr><td>Kayarak gidiyor.</td><td>\(f_k=\mu_k n\), hıza ters.</td><td>Statik katsayıyı kayan cisme yazmak.</td></tr>
+  <tr><td>Çember, sabit sürat, ip koparsa ne olur.</td><td>\(\sum F_{\text{merkez}}=mv^2/R\). İp kopunca teğet doğru.</td><td>Merkezkaç kuvveti eylemsiz çerçevede diyagrama eklemek.</td></tr>
+  <tr><td>Yolun yüksekliği değişiyor, sürat isteniyor, sürtünme yok veya işi kolay.</td><td>\(K_1+U_1=K_2+U_2\).</td><td>Yerçekimini hem potansiyelde hem işte iki kez saymak.</td></tr>
+  <tr><td>Sürtünme yol boyunca iş yapıyor, sürat isteniyor.</td><td>\(K_1+U_1+W_{\text{nc}}=K_2+U_2\).</td><td>Sürtünmeyi potansiyel diye yazmak. Sürtünmenin potansiyeli yoktur.</td></tr>
+  <tr><td>Yay, sıkışma veya uzama.</td><td>\(U_{\text{el}}=\tfrac12 kx^2\), \(x\) denge boyundan.</td><td>\(x\)’i keyfi bir orijinden ölçmek.</td></tr>
+  <tr><td>Güç, motor, “kaç watt”.</td><td>\(P=Fv\) sabit hızda; \(P_{\text{ort}}=\Delta W/\Delta t\).</td><td>Güç ile işi birbiri yerine koymak. Birim: watt joule/saniye’dir.</td></tr>
+  <tr><td>\(U(x)\) verilmiş, kuvvet veya denge isteniyor.</td><td>\(F_x=-dU/dx\). Minimum kararlı, maksimum kararsız.</td><td>Türevin işaretini unutup kuvveti potansiyelin azaldığı yöne ters çizmek.</td></tr>
+</table>
+
+<div class="box teal">
+  <div class="label">Yazılım tarafına çevirince</div>
+  <p>Serbest cisim diyagramı şartnamedir: sisteme dışarıdan gelen her kuvvet bir girdidir, cismin başkasına uyguladığı kuvvet girdi değildir. Eksen seçimi koordinat sözleşmesidir; bir kez seçilir, bütün denklemler ona uyar. Birim kontrolü tip kontrolüdür. Limit durum testtir: \(\mu=0\) olunca eski sürtünmesiz sonuç geri gelmeli, \(a=0\) olunca dinamik denklem denge denklemine inmeli, yay \(x=0\) iken esnek enerji sıfır olmalı.</p>
+</div>
+
+<h2>3. Konular birbirine nasıl bağlı</h2>
+<p>Dört bölüm ayrı ünite gibi durur, tek bir cümlenin açılımıdır: kuvvet hareketi değiştirir, bu değişimin iki muhasebesi vardır. Biri anlık, Newton. Biri yol boyunca biriken, iş ve enerji.</p>
+<div class="two">
+  <div class="box">
+    <div class="label">Anlık muhasebe</div>
+    <p>\(\sum\vec F=m\vec a\). Şu andaki kuvvetler, şu andaki ivmeyi verir. Asansör, sürtünme, viraj, ip gerilmesi buradan çıkar. İvmenin yönü net kuvvetin yönüdür.</p>
+  </div>
+  <div class="box">
+    <div class="label">Birikimli muhasebe</div>
+    <p>\(W_{\text{top}}=\Delta K\). Kuvvet yol boyunca iş yapar, sürat değişir. Kuvvet yalnız konuma bağlı ve korunumluysa iş, potansiyel farkına devredilir: \(\Delta K+\Delta U=W_{\text{nc}}\).</p>
+  </div>
+</div>
+<p>İkisi çelişmez. Kaykay çeyrek dairede iner. Enerji dipteki sürati verir, çünkü normal kuvvet yola dik olduğu için iş yapmaz. Dipte “normal kaç newton” diye sorulursa enerji yetmez; o anda \(\sum F_{\text{merkez}}=mv^2/R\) yazılır. Finalde ikisinin art arda istendiği soru, 7.4’ün doğal uzantısıdır. Çözüm PDF’sinde ikisi de vardır.</p>
+<p>Üçüncü yasa, enerjiyi bozmaz. İki cisim etkileşince kuvvetler eşit ve zıttır; iş ise yer değiştirmeye bağlıdır. Duvarı itip yerinden oynamıyorsan sen iş yapmazsın. Buz üstünde kayan iki patenci birbirini itince kuvvetler eşit, ivmeler kütleyle ters orantılıdır; enerji, bu işlerin toplamından gelir.</p>
+
+<h2>4. Slayttaki her örnek ne öğretiyor</h2>
+<p>Hoca slaytta tam da şu örneklerde durmuş. Her satır, çözüm PDF’sinde aynı numarayla çözülüdür.</p>
+<table class="tight">
+  <tr><th>Örnek</th><th>Düzen</th><th>Asıl ders</th></tr>
+  <tr><td>4.1</td><td>Üç kuvvet, biri açılı</td><td>Bileşen topla. Büyüklük \(\sqrt{R_x^2+R_y^2}\), yön \(\operatorname{atan2}(R_y,R_x)\).</td></tr>
+  <tr><td>4.5</td><td>Şişe 1,0 m’de duruyor</td><td>Önce kinematikten \(a\), sonra \(f=m|a|\). \(\mu_k=f/n\).</td></tr>
+  <tr><td>5.3</td><td>Motor, üç zincir, halka</td><td>Düğüm dengede. Düşey gerilme ağırlığa eşittir.</td></tr>
+  <tr><td>5.5</td><td>15° rampa, kova</td><td>İki serbest cisim. Denge: \(w_2=w_1\sin 15^\circ\).</td></tr>
+  <tr><td>5.6</td><td>Sürtünmesiz buz teknesi</td><td>Yatay kuvvet ivme verir. Normal ağırlığı dengeler, ivmeye karışmaz.</td></tr>
+  <tr><td>5.7</td><td>Aynı tekne, sürtünme var</td><td>\(a=(F_w-f_k)/m\). Sürtünme hıza terstir.</td></tr>
+  <tr><td>5.8</td><td>İnen asansör yavaşlıyor</td><td>Aşağı gidip yavaşlamak, yukarı ivmedir. \(T>mg\).</td></tr>
+  <tr><td>5.12</td><td>Hava kızaklı düzenek</td><td>İpler ortak \(a\) ve ortak \(T\). \(a=m_2 g/(m_1+m_2)\).</td></tr>
+  <tr><td>5.13</td><td>500 N sandık</td><td>Eşikte 230 N statik, sabit hızda 200 N kinetik. \(\mu_s>\mu_k\).</td></tr>
+  <tr><td>5.15</td><td>30° ile çekilen sandık</td><td>Çekişin düşey bileşeni normali azaltır. \(n\neq w\).</td></tr>
+  <tr><td>5.18</td><td>Limit hız</td><td>Direnç ağırlığa eşit olunca \(a=0\). Daha hızlanamaz.</td></tr>
+  <tr><td>5.19</td><td>İple çember çizen kızak</td><td>Merkeze doğru net kuvvet \(mv^2/R\). İp kopunca teğet.</td></tr>
+  <tr><td>5.20</td><td>Konik sarkaç</td><td>\(\tan\beta=v^2/(Rg)\). Düşeyde \(T\cos\beta=mg\).</td></tr>
+  <tr><td>5.22</td><td>Sürtünmesiz banket</td><td>\(\tan\beta=v^2/(Rg)\). Buzda da döner, tek bir tasarım hızında.</td></tr>
+  <tr><td>6.2</td><td>Traktör, 20 m, 36,9°</td><td>Her kuvvetin işi ayrı. Normal ve ağırlık iş yapmaz.</td></tr>
+  <tr><td>6.3</td><td>Aynı kızak, \(v_1=2{,}0\) m/s</td><td>\(W_{\text{top}}=\Delta K\). 6.2’nin 10,0 kJ’ü burada hıza döner.</td></tr>
+  <tr><td>6.6</td><td>Yay 1 cm basılıyor</td><td>İki negatif çarpımı pozitif iş. Yayda depolanan \(\tfrac12 kx^2\).</td></tr>
+  <tr><td>6.7</td><td>Kızak yaya çarpıyor</td><td>Sürtünmesizde enerji korunur. Sürtünmede \(W_f=-\mu_k mgx\).</td></tr>
+  <tr><td>6.8</td><td>Salıncak, yatay kuvvet</td><td>Sabit kuvvetin işi yolun şekline değil uçların farkına bağlıdır: \(W=F\cdot\Delta\vec r\).</td></tr>
+  <tr><td>6.9</td><td>Güç</td><td>\(P=\vec F\cdot\vec v\). Sabit kuvvetle hızlanırken anlık güç artar.</td></tr>
+  <tr><td>7.1–7.2</td><td>20,0 m/s ile atılan top</td><td>El bıraktıktan sonra yalnız yerçekimi. Tepe: \(v^2=2gh\).</td></tr>
+  <tr><td>7.3</td><td>İki top, farklı açı</td><td>Aynı yükseklikte süratler eşit. Hız vektörleri eşit değil.</td></tr>
+  <tr><td>7.4</td><td>Kaykay, \(R=3{,}00\) m</td><td>Normal iş yapmaz. Dipte \(v=\sqrt{2gR}\), \(n=3mg\).</td></tr>
+  <tr><td>7.5</td><td>Aynı çeyrek daire, sürtünme</td><td>Mekanik enerji azalır. Azalan kısım iç enerjiye gider.</td></tr>
+  <tr><td>7.6</td><td>30° rampa, çıkıp geri iner</td><td>Geri dönüş hızı 5,0 m/s değildir. Sürtünme iki yolda da negatif iş yapar.</td></tr>
+  <tr><td>7.9</td><td>2000 kg asansör, yay</td><td>Yerçekimi potansiyele, sürtünme \(W_{\text{nc}}\)’ye, yay \(\tfrac12 kx^2\)’ye yazılır. \(v=0\), \(a=0\) demek değildir.</td></tr>
+  <tr><td>7.14</td><td>\(U=\tfrac12 k(x^2+y^2)\)</td><td>\(F_x=-\partial U/\partial x=-kx\). Kuvvet orijine doğrudur. Denge kararlıdır.</td></tr>
+</table>
+
+<h2>5. Çalışma sırası</h2>
+<p>On iki oturum. Takvime yaymak sana kalmış; sıra bozulmasın. Her oturumun sonunda tek bir kontrol sorusu var. Cevabı yazamıyorsan o oturum bitmemiştir.</p>
+
+<div class="session"><div class="n">OTURUM 1 · Kuvvet vektördür</div>
+<p>Konu anlatımı 4.1–4.3, formül kağıdının vektör bloğu, çözüm 4.1. Bir kuvveti eksene dik iki bileşene ayır. Üç kuvveti bileşen bileşen topla. Yönü, hangi çeyrekte olduğuna bakarak söyle.</p>
+<p><strong>Kontrol.</strong> \(R_x&lt;0\), \(R_y&gt;0\) ise açı neden 180°’den küçük ve 90°’den büyük olmak zorunda?</p></div>
+
+<div class="session"><div class="n">OTURUM 2 · Newton 1 ve çerçeve</div>
+<p>Denge, eylemsiz çerçeve, otobüs ve çarpışma mankeni. Net kuvvet sıfırsa hız vektörü değişmez: duruyorsa durur, gidiyorsa aynı süratle doğru boyunca gider. İvmeli otobüs eylemsiz çerçeve değildir.</p>
+<p><strong>Kontrol.</strong> Çarpışma anında mankeni öne fırlatan bir kuvvet var mıdır?</p></div>
+
+<div class="session"><div class="n">OTURUM 3 · Newton 2, kütle, üçüncü yasa, diyagram</div>
+<p>Konu 4.5–4.8 ve çözüm 4.5. Ağırlık kuvvet, kütle değildir. Üçüncü yasa çifti iki ayrı cismin diyagramına yazılır, birbirini götürmez. Diyagrama hız, ivme ve “ma” çizilmez.</p>
+<p><strong>Kontrol.</strong> Ayda kütle değişir mi, ağırlık değişir mi? Tartı neyi okur?</p></div>
+
+<div class="session"><div class="n">OTURUM 4 · Denge problemleri</div>
+<p>Çözüm 5.3 ve 5.5. Her cisim için ayrı diyagram. Eksenleri şeklin üstüne çiz. Bilinmeyen sayısı kadar denklem.</p>
+<p><strong>Kontrol.</strong> 5.5’te kova ağırlığı \(w_1\sin 15^\circ\) değerini aşarsa sistem hâlâ dengede midir? Hangi cisim hangi yöne ivmelenir?</p></div>
+
+<div class="session"><div class="n">OTURUM 5 · Dinamik ve görünür ağırlık</div>
+<p>Çözüm 5.6, 5.7, 5.8, 5.12. İvmeyi eksene göre işaretle. Asansör aşağı inip yavaşlıyorsa \(a_y&gt;0\) (yukarı pozitif seçildiyse).</p>
+<p><strong>Kontrol.</strong> Serbest düşen asansörde tartı neden 0 okur da ağırlık hâlâ \(mg\)’dir?</p></div>
+
+<div class="session"><div class="n">OTURUM 6 · Sürtünme</div>
+<p>Çözüm 5.13 ve 5.15, konu anlatımındaki eğik düzlem. Statik eşitsizlik, kinetik eşitlik. Açılı çekişte normali yeniden çöz.</p>
+<p><strong>Kontrol.</strong> Sandığı sabit hızla çekmek, harekete geçirmekten neden daha az kuvvet ister?</p></div>
+
+<div class="session"><div class="n">OTURUM 7 · Limit hız ve çember</div>
+<p>Çözüm 5.18, 5.19, 5.20, 5.22. Merkezcil ivme bir kuvvet türü değildir; net kuvvetin merkeze bakan tarafıdır.</p>
+<p><strong>Kontrol.</strong> Sürtünmesiz banket neden tek bir hıza göre tasarlanır? Daha yavaş gidersen ne olur?</p></div>
+
+<div class="session"><div class="n">OTURUM 8 · İş ve kinetik enerji</div>
+<p>Çözüm 6.2 ve 6.3 art arda, bölünmeden. Her kuvvet için \(\phi\) açısını ayrıca söyle. Toplam iş kinetik değişimine eşittir.</p>
+<p><strong>Kontrol.</strong> Kızakta normal 11 700 N iken neden işi sıfırdır?</p></div>
+
+<div class="session"><div class="n">OTURUM 9 · Değişken kuvvet, yay, eğri, güç</div>
+<p>Çözüm 6.6, 6.7, 6.8, 6.9. İntegral, \(F_x\)–\(x\) grafiğinin altındaki alandır. Sabit kuvvet eğri yolda da \(W=\vec F\cdot\Delta\vec r\) ile bulunur.</p>
+<p><strong>Kontrol.</strong> Sabit kuvvetle hızlanan arabada yolun sonundaki anlık güç, ortalama gücün kaç katıdır?</p></div>
+
+<div class="session"><div class="n">OTURUM 10 · Mekanik enerji</div>
+<p>Çözüm 7.1’den 7.6’ya. Referans yüksekliğini bir kez seç. Sürtünmeyi potansiyele yazma, \(W_{\text{nc}}\) diye yaz.</p>
+<p><strong>Kontrol.</strong> 7.3’te aynı yükseklikte süratler eşitse hız vektörleri de eşit midir?</p></div>
+
+<div class="session"><div class="n">OTURUM 11 · Yay, gradyan, diyagram</div>
+<p>Çözüm 7.9, 7.14 ve enerji diyagramı. \(x\) yayın serbest boyundan ölçülür. Kuvvet, \(U\)’nun azaldığı yöne bakar.</p>
+<p><strong>Kontrol.</strong> 7.9’da asansör durduğu anda net kuvvet sıfır mıdır?</p></div>
+
+<div class="session"><div class="n">OTURUM 12 · Karışık prova</div>
+<p>Çözüm PDF’sinin sonundaki beş prova sorusunu çözüme bakmadan yaz. Sonra kendi işaretini, birimini ve limitini kontrol et. Takıldığın soru, hangi oturumun eksik kaldığını söyler.</p>
+<p><strong>Kontrol.</strong> Enerji dipteki hızı verdiyse, o noktadaki normali hangi yasa verir?</p></div>
+
+<h2>6. Bir soruyu baştan sona yazma sırası</h2>
+<p>Slayttaki çözüm stratejisinin Türkçesi. Bunu her soruda aynı sırayla uygula; final kâğıdında da bu sıra okunaklı puan toplar.</p>
+<ol>
+  <li><strong>Cümleyi yasaya çevir.</strong> Denge mi, ivme mi, enerji mi, çember mi? Yukarıdaki tabloya bak.</li>
+  <li><strong>Şekli küçük çiz.</strong> Yüzey, ip, açı, hız oku. Hız okunu kuvvet sanma; onu kenara, ince çiz.</li>
+  <li><strong>Her cisim için ayrı diyagram.</strong> Üzerine yalnız o cisme etki eden kuvvetler. Ağırlık, normal, gerilme, sürtünme, uygulanmış kuvvet. Başka cismin diyagramındaki kuvveti buraya taşıma.</li>
+  <li><strong>Eksen.</strong> Eğik düzlemde \(x\) yüzeye paralel, \(y\) yüzeye dik olsun. Çemberde pozitif radyal eksen merkeze baksın; slayt böyle yapıyor. Seçimi şeklin üstüne yaz.</li>
+  <li><strong>Bileşen.</strong> Ağırlığı veya açılı kuvveti bir kez ayır. Aynı kuvveti hem bütün hem bileşen diye iki kez denkleme koyma.</li>
+  <li><strong>Denklem.</strong> Eksen başına bir denklem. İki cisim varsa üçüncü yasadan gerilmeleri eşitle. İp uzamıyorsa ivme büyüklükleri eşittir; yönleri eksen seçiminden gelir.</li>
+  <li><strong>Bilinmeyen listesi.</strong> Denklem sayısı bilinmeyen sayısına eşit değilse eksik ilişki vardır: kinematik, \(f=\mu n\), \(a=v^2/R\) veya enerji.</li>
+  <li><strong>Cebir, sonra sayı.</strong> Önce sembol. Sayıyı en sonda koy. \(g=9{,}80\).</li>
+  <li><strong>Üç kontrol.</strong> Birim. İşaret (aşağı yavaşlayan asansörde \(T&gt;mg\) olmalı). Limit (\(\mu\to 0\), \(a\to 0\), \(\beta\to 0\)).</li>
+</ol>
+
+<h2>7. Sık düşülen yerler</h2>
+<p>Bunlar slaytların özellikle uyardığı hatalar. Her biri çözümlerde bir kez daha görünür.</p>
+<table>
+  <tr><th>Hata</th><th>Doğrusu</th></tr>
+  <tr><td>Ağırlığı kütle diye denkleme yazmak.</td><td>500 N bir kuvvettir. Kütle \(m=w/g=51{,}0\) kg.</td></tr>
+  <tr><td>Normali her zaman \(mg\) sanmak.</td><td>Normal, yüzeye dik bileşenlerin dengesinden çıkar. Açılı çekişte ve virajda değişir.</td></tr>
+  <tr><td>Statik sürtünmeyi hep \(\mu_s n\) almak.</td><td>Bu tavan değerdir. Durmakta olan sandıkta \(f_s\), diğer kuvvetleri dengeleyecek kadardır.</td></tr>
+  <tr><td>Üçüncü yasa çiftini aynı diyagramda yok etmek.</td><td>Çift, iki farklı cisme etkir. Aynı cismin diyagramında birbirini götüren kuvvetler çifti değildir.</td></tr>
+  <tr><td>İvmeli asansörde “aşağı gidiyor, ivme aşağı” demek.</td><td>Yön hızın yönüdür. İvme, hızın değişiminin yönüdür. Yavaşlama, hızın tersinedir.</td></tr>
+  <tr><td>Merkezkaç kuvvet çizmek.</td><td>Eylemsiz çerçevede böyle bir kuvvet yoktur. Net kuvvet merkeze bakar.</td></tr>
+  <tr><td>İp kopunca cismi yarıçap boyunca dışarı fırlatmak.</td><td>Net kuvvet kalkınca hız değişmez. Hız o anda teğettir.</td></tr>
+  <tr><td>Kuvvet dikken iş yazmak.</td><td>\(\phi=90^\circ\) ise \(W=0\). Normal, manyetik kuvvet, sabit uzunluklu ip.</td></tr>
+  <tr><td>Yerçekimini iki kez saymak.</td><td>Ya \(W_{\text{grav}}\) ya \(\Delta U_{\text{grav}}\). İkisi birden yazılırsa enerji iki kez inmiş olur.</td></tr>
+  <tr><td>Yayın \(x\)’ini yanlış yerden ölçmek.</td><td>\(x=0\), yayın gerilmemiş boyudur. Sıkışma da uzama da pozitif enerji biriktirir.</td></tr>
+  <tr><td>\(v=0\) görünce \(a=0\) sanmak.</td><td>Tepede top durur ama ivmesi \(g\)’dir. Yayın dibinde asansör bir an durur, yay hâlâ iter.</td></tr>
+  <tr><td>Geri gelen sandığın hızını gidiş hızı sanmak.</td><td>Sürtünme gidişte de dönüşte de negatif iş yapar. Dönüş daha yavaştır.</td></tr>
+  <tr><td>Gücü iş sanmak.</td><td>Aynı işi daha kısa sürede yapmak daha büyük güçtür. Birim watt’tır.</td></tr>
+</table>
+
+<h2>8. Sınav sabahı son bakış</h2>
+<p>Formül kağıdının ilk üç sayfası bu bakış için sıkıştırılmıştır. Sabah onu oku; konu anlatımını baştan açma. Şunlar ağızdan, kâğıda bakmadan çıkmalı:</p>
+<ul>
+  <li>\(\sum\vec F=\vec 0\) denge, \(\sum\vec F=m\vec a\) hareket, \(w=mg\) aşağı.</li>
+  <li>\(f_s\le\mu_s n\), \(f_k=\mu_k n\), sürtünme yüzeye paralel.</li>
+  <li>Eğik düzlem: paralel bileşen \(mg\sin\theta\), dik bileşen \(mg\cos\theta\).</li>
+  <li>Çember: \(\sum F_r = mv^2/R\), sürtünmesiz banket \(\tan\beta=v^2/(Rg)\).</li>
+  <li>\(W=Fs\cos\phi\), \(K=\tfrac12 mv^2\), \(W_{\text{top}}=K_2-K_1\).</li>
+  <li>\(U_{\text{grav}}=mgy\), \(U_{\text{el}}=\tfrac12 kx^2\), \(F_x=-dU/dx\).</li>
+  <li>Sürtünme varsa \(K_1+U_1+W_{\text{nc}}=K_2+U_2\), \(W_{\text{nc}}\) negatif.</li>
+  <li>\(P=\vec F\cdot\vec v\), \(1\,\mathrm{hp}=746\,\mathrm{W}\).</li>
+</ul>
+<div class="box">
+  <div class="label">Kâğıdı nasıl kullan</div>
+  <p>Çözüme başlamadan diyagramı çiz. Sayısal işlem hatalarını, sembol hâlini bir satır üstte bırakarak azalt. Son iki dakikayı birime ve işarete ayır. Bir soru kilitlenirse yasayı değiştir: Newton uzuyorsa enerji, enerji normal kuvveti veremiyorsa o anda Newton.</p>
+</div>
+<p class="small">Sıradaki dosya konu anlatımıdır. Haritadaki oturum numarası, oradaki bölüm başlığıyla aynı sıradadır.</p>
